@@ -1,5 +1,4 @@
 
-# 🌐 LLM Agent [GyaanSetu](https://tds-bonus-project-llm-agent.vercel.app/) — Browser-Based Multi-Tool Reasoning
 
 This project is a **proof-of-concept (POC)** for building a **browser-based LLM agent** that can combine **natural language reasoning** with **external tools** like search engines, pipelined APIs, and even **live JavaScript execution**.  
 
@@ -74,8 +73,8 @@ This POC reimplements the above loop in **browser JavaScript**, connected to pro
 1. Clone this repo:
 
    ```bash
-   git clone https://github.com/23f1000805/tds-bonus-project-LLM-Agent.git
-   cd tds-bonus-project-LLM-Agent
+   git clone https://github.com/23f1002560/tds-LLX.git
+   cd tds-LLX
    ```
 
 2. Open `index.html` in your browser.
